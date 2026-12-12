@@ -77,7 +77,8 @@ const translations = {
     t_night: "Ночь",
     t_breakup: "Песня про расставание",
     t_oursummer: "НАШЕ ЛЕТО",
-    t_workless: "Безработный мудила"
+    t_workless: "Безработный мудила",
+    t_jerk: "Уебок (Speed up)"
   },
   en: {
     menu_bio: "Biography",
@@ -107,7 +108,8 @@ const translations = {
     t_night: "Night",
     t_breakup: "Breakup Song",
     t_oursummer: "OUR SUMMER",
-    t_workless: "Unemployed asshole"
+    t_workless: "Unemployed asshole",
+    t_jerk: "Jerk (Speed up)"
   }
 };
 
